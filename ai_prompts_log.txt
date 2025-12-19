@@ -1,0 +1,9 @@
+
+--- Session at 1766127906 ---
+Sinh code khoi tao chuong trinh Quiz Game don gian.
+Bo sung random cau hoi va luu diem vao file.
+Giai thich cach rand(), struct, fopen hoat dong.
+Viet lai code gon gang, co comment.
+Fix loi dua tren log va code.
+Refactor code de de bao tri, tach ham.
+Uu va nhuoc diem khi dung AI de viet chuong trinh nay la gi?

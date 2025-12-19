@@ -1,0 +1,2 @@
+cd "c:\Users\ADMIN\Documents\quizz\" ; if ($?) { |1
+chcp 65001cd "c:\Users\ADMIN\Documents\quizz\" ; if ($?) { gcc ,3
